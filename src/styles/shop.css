@@ -1,0 +1,14 @@
+.shop-header-band {
+  background: linear-gradient(
+    180deg,
+    rgba(232, 221, 204, 0.45) 0%,
+    rgba(248, 245, 239, 1) 100%
+  );
+}
+
+.filter-pill-active {
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+  border-color: var(--color-charcoal);
+}
+

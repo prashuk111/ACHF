@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg-wall" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F0E6"/>
+      <stop offset="100%" stop-color="#E5DAC7"/>
+    </linearGradient>
+    <linearGradient id="travertine" x1="0" y1="530" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDD0BC"/>
+      <stop offset="100%" stop-color="#C8B69D"/>
+    </linearGradient>
+    <pattern id="terry-weave" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#AE9061" fill-opacity="0.16"/>
+      <circle cx="6" cy="6" r="0.8" fill="#282622" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg-wall)"/>
+  <rect y="545" width="600" height="255" fill="url(#travertine)"/>
+  <line x1="0" y1="545" x2="600" y2="545" stroke="#AE9061" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Soft sunlight cast -->
+  <polygon points="0,0 280,0 480,545 0,545" fill="#FFFFFF" fill-opacity="0.22"/>
+
+  <!-- Bottom folded sand towel -->
+  <rect x="115" y="455" width="370" height="90" rx="18" fill="#D2C0A8"/>
+  <rect x="115" y="455" width="370" height="90" rx="18" fill="url(#terry-weave)"/>
+  <line x1="128" y1="482" x2="472" y2="482" stroke="#AE9061" stroke-opacity="0.45" stroke-width="1.5"/>
+  <line x1="128" y1="487" x2="472" y2="487" stroke="#AE9061" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- Middle folded champagne towel -->
+  <rect x="135" y="370" width="330" height="88" rx="18" fill="#E8DDCC"/>
+  <rect x="135" y="370" width="330" height="88" rx="18" fill="url(#terry-weave)"/>
+  <line x1="148" y1="397" x2="452" y2="397" stroke="#AE9061" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="148" y1="402" x2="452" y2="402" stroke="#AE9061" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- Top folded warm ivory towel -->
+  <rect x="158" y="290" width="284" height="82" rx="18" fill="#F8F5EF"/>
+  <rect x="158" y="290" width="284" height="82" rx="18" fill="url(#terry-weave)"/>
+  <line x1="170" y1="316" x2="430" y2="316" stroke="#AE9061" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Editorial temporary placeholder caption -->
+  <rect x="160" y="640" width="280" height="58" fill="#F8F5EF" fill-opacity="0.88" stroke="#AE9061" stroke-opacity="0.4"/>
+  <text x="300" y="665" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#282622">BATH TEXTILES</text>
+  <text x="300" y="685" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#6F695F">STUDIO PLACEHOLDER VISUAL</text>
+</svg>
+
