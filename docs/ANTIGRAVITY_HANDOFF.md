@@ -1,8 +1,8 @@
 # Aadhinath Collection — Redesign Handoff & Milestone Log
 
-**Project Path:** `/Users/ibm/.gemini/antigravity/scratch/aadhinath-collection`  
-**Last Updated:** 2026-12-01  
-**Current Status:** All 6 Redesign Milestones Complete (Validated Clean Build)
+**Project Path:** `/Users/ibm/Downloads/aadhinath-collection`  
+**Last Updated:** 2026-12-02  
+**Current Status:** Luxury Editorial Header Redesign Complete (Validated Clean Build)
 
 ---
 
@@ -45,3 +45,4 @@ Project is clean, lint-free, and builds with zero TypeScript or Vite errors.
 - [x] **Motion Batch 3:** Wired `CategoryShowcase` (progressive reveal + clip-path mask + title/arrow hover), `ProductCard` (`RevealImage` + secondary hover crossfade + wishlist micro-interaction), `BrandStorySection` & `PromotionalBanner` (coordinated split/inset + scrubbed image travel), `Footer` (quiet reveal), and `ProductDetailPage` (`RevealImage` + `"Added"` feedback).
 - [x] **Motion Batch 4:** Verified `npm run lint` (`oxlint`: 0 warnings, 0 errors across 45 files) and `npm run build` (`tsc -b && vite build`: 0 errors).
 - [x] **Motion Batch 5 — Full-Site Motion Architecture & Secondary Pages:** Extracted shared `src/utils/motionConfig.ts` and `src/hooks/useOverlayMotion.ts` (`useDrawerSlide`, `useModalReveal`), added `useProductDetailEntrance` in `useGsapAnimations.ts`, wired GSAP choreography into `ShopPage`, `ProductDetailPage`, `AboutPage`, `ContactPage`, and `PoliciesPage`, unified drawer/modal entrances across `WishlistDrawer`, `BagDrawer`, `QuickViewModal`, `MobileNav`, and `SearchModal`, and verified `oxlint` (0 warnings, 0 errors across 47 files) + `tsc -b && vite build` (648ms).
+- [x] **Header Redesign — Luxury Editorial Masthead, Mega-Menu & Mobile Drawer:** Redesigned `BrandLogo.tsx` with inline geometric `A` loom/shuttle monogram and live `Cormorant Garamond` serif lockup (`masthead`, `horizontal`, `compact`, `mark`); refined `AnnouncementBar.tsx` into a slim editorial strip with sentence-case typography; redesigned `Header.tsx` into a two-tier asymmetric desktop masthead (monogram + serif wordmark + Indore brand descriptor on left, spaced typographic Search/Wishlist/Bag utilities on right, separate navigation row below with title-case links, active hairline indicators, and compact scroll transition with hysteresis) plus dedicated mobile top bar; added `MegaMenu.tsx` (3-column numbered departments index, hover/focus-reactive category image preview, and Seasonal Edit feature with GSAP open/close choreography and `Escape` focus restoration); upgraded `MobileNav.tsx` into a full-height (`100dvh`) editorial drawer with smooth GSAP open/close transitions, body scroll lock, expandable departments, and `44px+` touch targets; isolated header styling in `src/styles/header.css` with `prefers-reduced-motion` support; verified `oxlint` (0 warnings, 0 errors across 48 files) and `tsc -b && vite build`.

@@ -1,0 +1,94 @@
+/* Architectural & Editorial Header Styles */
+
+.ac-header-shell {
+  transition:
+    background-color 420ms var(--ease-editorial),
+    border-color 420ms var(--ease-editorial),
+    box-shadow 420ms var(--ease-editorial);
+}
+
+.ac-header-masthead {
+  transition:
+    padding-top 420ms var(--ease-editorial),
+    padding-bottom 420ms var(--ease-editorial);
+}
+
+.ac-header-navrow {
+  transition:
+    padding-top 420ms var(--ease-editorial),
+    padding-bottom 420ms var(--ease-editorial),
+    border-color 420ms var(--ease-editorial);
+}
+
+/* Refined hairline underline for editorial navigation links */
+.ac-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding-block: 0.35rem;
+  color: var(--color-charcoal);
+  transition: color 280ms var(--ease-editorial);
+}
+
+.ac-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 340ms var(--ease-editorial);
+}
+
+.ac-nav-link:hover,
+.ac-nav-link:focus-visible {
+  color: var(--color-gold);
+}
+
+.ac-nav-link:hover::after,
+.ac-nav-link:focus-visible::after,
+.ac-nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.ac-nav-link.is-active {
+  color: var(--color-charcoal);
+}
+
+/* Utility action subtle underline */
+.ac-utility-btn {
+  position: relative;
+  transition: color 260ms var(--ease-editorial);
+}
+
+.ac-utility-btn:hover {
+  color: var(--color-gold);
+}
+
+/* Mega-menu editorial image crossfade */
+.ac-megamenu-preview-img {
+  transition:
+    transform 700ms var(--ease-editorial),
+    opacity 320ms var(--ease-editorial);
+}
+
+.ac-megamenu-preview:hover .ac-megamenu-preview-img {
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ac-header-shell,
+  .ac-header-masthead,
+  .ac-header-navrow,
+  .ac-nav-link,
+  .ac-nav-link::after,
+  .ac-utility-btn,
+  .ac-megamenu-preview-img {
+    transition: none !important;
+  }
+}
+
